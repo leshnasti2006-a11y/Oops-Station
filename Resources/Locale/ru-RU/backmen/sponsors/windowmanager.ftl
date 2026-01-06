@@ -1,4 +1,4 @@
-sponsor-win-manager-title = Спонсор панель
+sponsor-win-manager-title = Призрак панель
 sponsor-win-manager-tier = Ваш уровень:
 sponsor-win-manager-ghost-default = Стандартный
 sponsor-win-manager-ghost-tier1 = Анимированный Стандартный
@@ -26,7 +26,7 @@ sponsor-win-manager-tier-11 = Поддержка Сервера
 sponsor-win-manager-tier-12 = Приоритетный Вход
 sponsor-win-manager-tier-23 = Администрация
 sponsor-win-manager-tier-24 = Старший состав
-sponsor-win-manager-tier-25 = Совет
+sponsor-win-manager-tier-25 = Полный доступ
 sponsor-win-manager-ghost-Veta = Вета
 sponsor-win-manager-ghost-Boroven = Кор
 sponsor-win-manager-ghost-Memes = Memes

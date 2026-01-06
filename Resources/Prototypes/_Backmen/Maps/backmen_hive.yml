@@ -2,7 +2,7 @@
   id: BackmenHive
   mapName: 'The Hive'
   mapPath: /Maps/Backmen/backmen_hive.yml
-  minPlayers: 10
+  minPlayers: 0
   stations:
     TheHive:
       stationProto: StandardNanotrasenStation

@@ -6,7 +6,7 @@
   name: guide-entry-rules
   ruleEntry: true
   priority: 10
-  text: "/ServerInfo/Guidebook/ServerRules/DefaultRules.xml"
+  text: "/ServerInfo/Corvax/Guidebook/ServerRules/MrpRuleset.xml"
 
 - type: guideEntry
   id: CoreRuleset
@@ -41,22 +41,28 @@
   name: guide-entry-rules-core
   ruleEntry: true
   priority: 10
-  text: "/ServerInfo/Guidebook/ServerRules/CoreRules/RuleC0.xml"
+  text: "/ServerInfo/Corvax/Guidebook/ServerRules/MrpRuleset.xml"
   children:
-  - RuleC1
-  - RuleC2
-  - RuleC3
-  - RuleC4
-  - RuleC5
-  - RuleC6
-  - RuleC7
-  - RuleC8
-  - RuleC9
-  - RuleC10
-  - RuleC11
-  - RuleC12
-  - RuleC13
-  - RuleC14
+  - Rule0
+  - Rule1
+  - Rule2
+  - Rule3
+  - Rule3.1
+  - Rule3.2
+  - Rule3.3
+  - Rule3.4
+  - Rule3.5
+  - Rule3.6
+  - Rule3.7
+  - Rule3.8
+  - Rule3.9
+  - Rule4
+  - Rule5
+  - Rule6
+  - Rule7
+  - Rule8
+  - Rule9
+  - Rule10
 
 - type: guideEntry
   id: RuleC1

@@ -3,8 +3,8 @@
   mapName: 'Marathon Station'
   mapPath: /Maps/marathon.yml
   # Corvax-start
-  minPlayers: 25
-  maxPlayers: 55
+  minPlayers: 0
+  maxPlayers: 999
   # Corvax-end
   stations:
     Marathon:

@@ -2,7 +2,7 @@
   id: BackmenDelta
   mapName: 'WonderDelta Station'
   mapPath: /Maps/Backmen/WonderDelta.yml
-  minPlayers: 30
+  minPlayers: 0
   stations:
     Delta:
       stationProto: StandardNanotrasenStation

@@ -3,7 +3,7 @@
   mapName: 'Rook'
   mapPath: /Maps/Backmen/backmen_rook.yml
   minPlayers: 0
-  maxPlayers: 20
+  maxPlayers: 999
   stations:
     Rook:
       stationProto: StandardNanotrasenStation

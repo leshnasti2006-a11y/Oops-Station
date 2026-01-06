@@ -2,8 +2,8 @@
   id: Exo
   mapName: 'Exo'
   mapPath: /Maps/exo.yml
-  minPlayers: 40
-  maxPlayers: 80
+  minPlayers: 0
+  maxPlayers: 999
   stations:
     Exo:
       stationProto: StandardNanotrasenStation

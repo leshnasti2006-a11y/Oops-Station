@@ -2,7 +2,7 @@
   id: BackmenTortuga
   mapName: 'Tortuga'
   mapPath: /Maps/Backmen/backmen_tortuga.yml
-  minPlayers: 10
+  minPlayers: 0
   stations:
     Tortuga:
       stationProto: StandardNanotrasenStation

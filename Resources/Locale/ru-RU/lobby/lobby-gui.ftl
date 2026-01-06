@@ -1,4 +1,4 @@
-ui-lobby-title = Лобби: { $serverName }
+ui-lobby-title = [RU][MRP] 🌍 OopsStation I Main 🌍 [TTS]
 ui-lobby-ahelp-button = АХелп
 ui-lobby-options-button = Настройки
 ui-lobby-leave-button = Выйти

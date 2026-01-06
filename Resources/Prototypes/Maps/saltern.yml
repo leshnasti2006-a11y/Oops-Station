@@ -4,7 +4,7 @@
   mapPath: /Maps/saltern.yml
   # Corvax-start
   minPlayers: 0
-  maxPlayers: 25
+  maxPlayers: 999
   # Corvax-end
   fallback: true
   stations:

@@ -5,8 +5,8 @@
   maxRandomOffset: 0
   randomRotation: false
   # Corvax-start
-  minPlayers: 20
-  maxPlayers: 50
+  minPlayers: 0
+  maxPlayers: 999
   # Corvax-end
   stations:
     Train:

@@ -2,7 +2,7 @@
   id: Fland
   mapName: 'Fland Installation'
   mapPath: /Maps/fland.yml
-  minPlayers: 55 # Corvax
+  minPlayers: 0 # Corvax
   stations:
     Fland:
       stationProto: StandardNanotrasenStation

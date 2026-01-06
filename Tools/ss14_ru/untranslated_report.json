@@ -51193,7 +51193,7 @@
           "file_path": "launcher\\launcher-connecting.ftl",
           "key": "connecting-title",
           "en_value": "Space Station 14",
-          "ru_value": "Backmen 14",
+          "ru_value": "Oops Station 14",
           "type": "partial",
           "priority": "medium"
         },

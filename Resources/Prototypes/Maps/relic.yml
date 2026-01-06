@@ -4,8 +4,8 @@
   mapPath: /Maps/relic.yml
   maxRandomOffset: 0
   randomRotation: false
-  minPlayers: 15
-  maxPlayers: 35
+  minPlayers: 0
+  maxPlayers: 999
   stations:
     Relic:
       stationProto: StandardNanotrasenStation
